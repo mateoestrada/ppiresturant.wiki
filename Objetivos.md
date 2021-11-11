@@ -1,0 +1,5 @@
+-Establecer facilidad y funcionalidad para los usuarios.
+-Tener control en la gestión de ayuda e inquietudes de los usuarios.
+-Arreglar cada falencia al lo largo del proyecto.
+-Alcanzar reconocimiento.
+-Llegar a muchos usuarios.
