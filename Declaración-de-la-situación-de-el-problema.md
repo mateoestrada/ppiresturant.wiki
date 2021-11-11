@@ -1,0 +1,2 @@
+Esta idea está orientada para los restaurantes, para poder brindar una mejor atención y comodidad a los clientes. Será una app en la que los restaurantes que deseen, podrán crear perfiles de esta app para reservar nuestros asientos e ir a comer. La aplicación funcionará con una dinámica de reserva de sillas como en el cine, podremos saber si en los restaurantes hay sillas disponibles y en el caso que no hayan podremos recibir notificaciones cuando exista la disponibilidad, y muchas más funciones que se podrán agregar más adelante.
+
