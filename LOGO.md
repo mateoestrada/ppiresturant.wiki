@@ -1,1 +1,1 @@
-![](C:\Users\ESTUDIANTES\Downloads\Logo easy restaurant.jpeg)
+[](C:\Users\ESTUDIANTES\Downloads\Logo easy restaurant.jpeg)
