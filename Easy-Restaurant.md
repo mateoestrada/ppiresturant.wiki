@@ -1,1 +1,0 @@
-Nuestro proyecto de reservas de restaurantes a tiempo real
