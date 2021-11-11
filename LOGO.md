@@ -1,1 +1,1 @@
-![](Archivo JPEG (.jpeg))
+.
