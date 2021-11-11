@@ -1,1 +1,1 @@
-Welcome to the ppiresturant wiki!
+Nuestro proyecto de reservas de restaurantes a tiempo real
