@@ -1,1 +1,1 @@
-![](%20easy%20restaurant.jpeg)
+![Logo](https://github.com/mateoestrada/ppiresturant/blob/master/Logo%20easy%20restaurant.jpeg)
