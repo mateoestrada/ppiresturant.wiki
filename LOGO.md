@@ -1,1 +1,1 @@
-![](file:///C:/Users/ESTUDIANTES/Downloads/Logo%20easy%20restaurant.jpeg)
+![](%20easy%20restaurant.jpeg)
